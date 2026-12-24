@@ -743,6 +743,84 @@
       "video_url": "https://www.youtube.com/watch?v=gZoh3DyX8CY",
       "video_title": "Campeonato de Catalunya 4 Mod. 1ª Div- CUADRO 47/2",
       "match_key": "v557:bc610a1c144589fd5e323a0720ab2746"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-18",
+      "home_team": "C.B. 2000 CERDANYOLA “C”",
+      "away_team": "C.B. VILANOVA",
+      "verified": true,
+      "player1": "RAMOS CLARES, FRANCISCO JAVIER",
+      "player2": "TORRA MENTUY, EDUARD",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=AqQgtmiBdSg",
+      "video_title": "Lliga Catalana de 4 Modalitats, 2ª Div.",
+      "match_key": "v557:9542bc43fda749696f9cfd448999a19d"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-18",
+      "home_team": "C.B. 2000 CERDANYOLA “C”",
+      "away_team": "C.B. VILANOVA",
+      "verified": true,
+      "player1": "SARRATE POCH, PERE",
+      "player2": "INGLADA ROCA, ESTEVE",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=rYA0L7uBC8U",
+      "video_title": "Lliga Catalana 4 Modalitats",
+      "match_key": "v557:94653735520236ae7cd3f9502d4d3a0f"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-18",
+      "home_team": "C.B. 2000 CERDANYOLA “C”",
+      "away_team": "C.B. VILANOVA",
+      "verified": true,
+      "player1": "DEIBIS FERNÁNDEZ, YHOJAN",
+      "player2": "SISTANÉ PLANELLA, JAUME",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=JCxJYinBdgg",
+      "video_title": "Lliga Catalana de 4 Modalitats, 2ª Div., 3 Bandas",
+      "match_key": "v557:dab95b267d60a0b7cedfe5d1e79cb7a9"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-18",
+      "home_team": "C.B. 2000 CERDANYOLA “C”",
+      "away_team": "C.B. VILANOVA",
+      "verified": true,
+      "player1": "MIGUEL MATEU, JULIO RAMÓN",
+      "player2": "PÉREZ BLANCH, ROMÀ",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=XA_qLAAD9_0",
+      "video_title": "Lliga Catalana 4 Modalitats, Banda",
+      "match_key": "v557:be9dc5aaa87009923bfad938536c70a2"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-10-25",
+      "home_team": "C.B. 2000 CERDANYOLA \"A\"",
+      "away_team": "C.B. SANTS \"B\"",
+      "verified": true,
+      "player1": "BARRIENTOS CABALLERO, JOAN JOSEP",
+      "player2": "CANDEAL DOMINGUEZ, MANUEL",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=wOMIS_WswTE",
+      "video_title": "Liga 4 Modalitats:LIBRE Cerdanyola A ( J Barrientos ) vs Sants B ( M. Candeal)",
+      "match_key": "v557:3cbb27087de74f83aaff0f493a673915"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-10-25",
+      "home_team": "C.B. 2000 CERDANYOLA \"A\"",
+      "away_team": "C.B. SANTS \"B\"",
+      "verified": true,
+      "player1": "SOTO OLIVER, LLUÍS",
+      "player2": "BONET CARMONA, SEBASTIÀ",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=MkVB1_bJXeA",
+      "video_title": "Liga 4 Modalitats:CUADRO BANDA Cerdanyola A ( L.Soto) Vs Sants B (S. Bonet)",
+      "match_key": "v557:f554fa57ea9ede7d01d6b70679f5fbb4"
     }
   ]
 }
