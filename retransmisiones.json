@@ -717,6 +717,32 @@
       "video_url": "https://www.youtube.com/watch?v=YWdUuNEOFaU",
       "video_title": "II TORNEIG 600 - GRUP AB - JOSEP Mª PRATS vs MANEL LOZANO",
       "verified": true
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-11",
+      "home_team": "C.B. 2000 CERDANYOLA \"A\"",
+      "away_team": "C.B PRAT",
+      "verified": true,
+      "player1": "BARRIENTOS CABALLERO, JOAN JOSEP",
+      "player2": "NAVARRO GARCÍA, FRANCISCO",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=c-bRqCRg3N0",
+      "video_title": "Campeonato de Cataluya 4 Mod 1ª Div- LIBRE",
+      "match_key": "v557:bea1b336242639d350405f2e89c2a320"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-12-11",
+      "home_team": "C.B. 2000 CERDANYOLA \"A\"",
+      "away_team": "C.B PRAT",
+      "verified": true,
+      "player1": "AGUT BONSFILLS, RAMON",
+      "player2": "PEÑA MARTÍNEZ, FRANCISCO",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=gZoh3DyX8CY",
+      "video_title": "Campeonato de Catalunya 4 Mod. 1ª Div- CUADRO 47/2",
+      "match_key": "v557:bc610a1c144589fd5e323a0720ab2746"
     }
   ]
 }
