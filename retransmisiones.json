@@ -821,6 +821,84 @@
       "video_url": "https://www.youtube.com/watch?v=MkVB1_bJXeA",
       "video_title": "Liga 4 Modalitats:CUADRO BANDA Cerdanyola A ( L.Soto) Vs Sants B (S. Bonet)",
       "match_key": "v557:f554fa57ea9ede7d01d6b70679f5fbb4"
+    },
+    {
+      "club_id": "9",
+      "match_date": "2026-10-24",
+      "home_team": "C.B. MATARÓ",
+      "away_team": "ALICANTE B.C.",
+      "verified": true,
+      "player1": "Sergio Martínez",
+      "player2": "Sergio Cantó Ortega",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=Ik57xWPdcKs",
+      "video_title": "Sergio Martínez - Sergio Canto ⚪🔴🟡 CB Mataró  - Alicante.B.C",
+      "match_key": "v557:7605901f28b1e5624ce8cdc87ec14923"
+    },
+    {
+      "club_id": "9",
+      "match_date": "2026-10-24",
+      "home_team": "C.B. MATARÓ",
+      "away_team": "ALICANTE B.C.",
+      "verified": true,
+      "player1": "Pau Benitez Reina",
+      "player2": "Ricardo García Alarcón",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=sve19gaWaBE",
+      "video_title": "Pau Benítez - Ricardo García ⚪🔴🟡 CB Mataró  - Alicante.B.C",
+      "match_key": "v557:d8b2ec8c6bd0c9a650f61dd56c05277b"
+    },
+    {
+      "club_id": "9",
+      "match_date": "2026-10-24",
+      "home_team": "C.B. MATARÓ",
+      "away_team": "ALICANTE B.C.",
+      "verified": true,
+      "player1": "Raúl Uceda López",
+      "player2": "José M. Gómez Bravo",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=NIRoAvNq7lw",
+      "video_title": "Raúl Uceda - José M. Gómez Bravo ⚪🔴🟡 CB Mataró \"C\" - Alicante.B.C \"A\"",
+      "match_key": "v557:7bdd956b746c7616bdce227831172b6d"
+    },
+    {
+      "club_id": "9",
+      "match_date": "2026-10-24",
+      "home_team": "C.B. MATARÓ",
+      "away_team": "ALICANTE B.C.",
+      "verified": true,
+      "player1": "Albert Segarra Solé",
+      "player2": "José García Navarro",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=aa2V52qc8RU",
+      "video_title": "Albert Segarra - José García ⚪🔴🟡 CB Mataró \"C\" - Alicante.B.C \"A\"",
+      "match_key": "v557:572937187124f5ba6e6c63787a7016eb"
+    },
+    {
+      "club_id": "13",
+      "match_date": "2026-09-12",
+      "home_team": "INVIKTCUES GRANOLLERS",
+      "away_team": "MADRID E. NACIONAL",
+      "verified": true,
+      "player1": "Sergio Jiménez Galera",
+      "player2": "Joseba Escribano Blanco",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=tvkFSOIMiv0",
+      "video_title": "Liga Nacional Division Honor Granollers A - Madrid Escuela Nacional",
+      "match_key": "v557:8513b4f962fe09a9c236be04c56704b1"
+    },
+    {
+      "club_id": "13",
+      "match_date": "2026-09-12",
+      "home_team": "INVIKTCUES GRANOLLERS",
+      "away_team": "MADRID E. NACIONAL",
+      "verified": true,
+      "player1": "Juan C. Pareras Méndez",
+      "player2": "Valentín Andaluz Antón",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=QSpa0atkBHE",
+      "video_title": "Liga Nacional Division Honor Granollers A - Madrid Escuela Nacional",
+      "match_key": "v557:26ab75c05b4312d25958a3d14489d538"
     }
   ]
 }
