@@ -1,0 +1,86 @@
+name: Sincronizar retransmisiones
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sincronizar-videos
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Incorporar enlaces verificados de Netlify al JSON
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, urllib.request, unicodedata
+          from urllib.error import HTTPError
+
+          def get_json(url, headers={}, data=None, method=None):
+              req=urllib.request.Request(url, data=data, headers={'User-Agent':'Billar-Catalunya-Videoteca/1',**headers}, method=method)
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  return json.loads(r.read(8_000_000))
+
+          endpoint='https://billar-cerdanyola.netlify.app/.netlify/functions/video-catalog'
+          upstream=get_json(endpoint)
+          if upstream.get('schema_version')!=1 or not isinstance(upstream.get('rows'),list):
+              raise SystemExit('Catálogo Netlify inválido; no se modifica GitHub')
+          api='https://api.github.com/repos/'+os.environ['REPO']+'/contents/retransmisiones.json'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
+          public_keys={'scope','match_key','club_id','match_date','home_team','away_team','player1','player2','video_url','video_title','verified','fcb_acta','fcb_source'}
+
+          def safe(r):
+              if not isinstance(r,dict) or r.get('verified') is not True:
+                  return None
+              if not re.fullmatch(r'https://(?:www\.)?youtube\.com/watch\?v=[A-Za-z0-9_-]{11}',str(r.get('video_url',''))):
+                  return None
+              scope=r.get('scope')
+              date=str(r.get('match_date',''))
+              if scope not in ('match','acta','encounter','individual') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date):
+                  return None
+              if scope in ('match','acta','individual') and not all(isinstance(r.get(k),str) and r[k].strip() for k in ('player1','player2')):
+                  return None
+              if scope=='individual' and not re.fullmatch(r'/frontend/individuals/(?:partides-grup|partides-eliminatories|grups)/\d+/\d+/\d+(?:/\d+)?',str(r.get('fcb_source',''))):
+                  return None
+              if scope=='match' and not all(r.get(k) for k in ('match_key','home_team','away_team')):
+                  return None
+              if scope=='acta' and not re.fullmatch(r'/frontend/lligues/partides/\d+/\d+/\d+/\d+/\d+',str(r.get('fcb_acta',''))):
+                  return None
+              if scope=='encounter' and not (r.get('fcb_acta') or (r.get('home_team') and r.get('away_team'))):
+                  return None
+              return {k:v for k,v in r.items() if k in public_keys and (isinstance(v,str) and len(v)<=500 or k=='verified' and v is True)}
+
+          def name(s):
+              x=unicodedata.normalize('NFD',str(s or '')).lower()
+              return ' '.join(sorted(re.findall(r'[a-z0-9]+',''.join(c for c in x if unicodedata.category(c)!='Mn'))))
+
+          def key(r):
+              return (r.get('scope'),r.get('fcb_acta',''),r.get('fcb_source',''),r.get('match_date',''),name(r.get('home_team')),name(r.get('away_team')),tuple(sorted((name(r.get('player1')),name(r.get('player2'))))),r.get('video_url'))
+
+          for retry in range(3):
+              meta=get_json(api+'?ref=main',headers)
+              current=json.loads(base64.b64decode(meta['content']))
+              if current.get('version')!=1 or not isinstance(current.get('retransmisiones'),list):
+                  raise SystemExit('JSON GitHub inválido; no se sobrescribe')
+              rows=current['retransmisiones']
+              seen={key(r) for r in rows if isinstance(r,dict)}
+              added=0
+              for raw in upstream['rows']:
+                  r=safe(raw)
+                  if r and key(r) not in seen:
+                      rows.append(r); seen.add(key(r)); added+=1
+              if not added:
+                  print('No hay nuevos enlaces verificados'); break
+              payload=json.dumps({'message':f'Añadir {added} retransmisiones verificadas','branch':'main','sha':meta['sha'],'content':base64.b64encode((json.dumps(current,ensure_ascii=False,indent=2)+'\n').encode()).decode()}).encode()
+              try:
+                  get_json(api,{**headers,'Content-Type':'application/json'},payload,'PUT')
+                  print(f'Añadidos {added} enlaces; total {len(rows)}'); break
+              except HTTPError as e:
+                  if e.code not in (409,422) or retry==2: raise
+          PY
