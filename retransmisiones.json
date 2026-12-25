@@ -925,6 +925,45 @@
       "video_url": "https://www.youtube.com/watch?v=a8LkkpaGQyE",
       "video_title": "3B Cerdanyola A (Márquez) - Monforte (Lozano)",
       "match_key": "v557:1bb05e5428c78dfbd90c4e76da1712e0"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-19",
+      "home_team": "C.B. SANT ADRIÀ \"D\"",
+      "away_team": "B.C. GRANOLLERS \"D\"",
+      "verified": true,
+      "player1": "SOGUÉS BELTRÁN, CARLOS",
+      "player2": "ARDISSON VIEIRA DOS SANTOS, ANTON",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=-wemtovsxVA",
+      "video_title": "LIGA CATALANA 3 BANDAS 3ªDIV - SANT ADRIA (SOGUES) VS GRANOLLERS (ARDISSON)",
+      "match_key": "v557:9256356dc16e969a25ef98c103d97b37"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-19",
+      "home_team": "C.B. SANT ADRIÀ \"D\"",
+      "away_team": "B.C. GRANOLLERS \"D\"",
+      "verified": true,
+      "player1": "JIMÉNEZ BOTIAS, MAX",
+      "player2": "CLAPÉS MIRÓ, JORDI",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=kS8vUxzpuaQ",
+      "video_title": "LIGA CATALANA 3 BANDAS 3ªDIV - SANT ADRIA (MAX) VS GRANOLLERS (CLAPES)",
+      "match_key": "v557:f2e8bdb4035af2ca0d37d49d5bbfc326"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-19",
+      "home_team": "C.B. SANT ADRIÀ \"D\"",
+      "away_team": "B.C. GRANOLLERS \"D\"",
+      "verified": true,
+      "player1": "ARIAS HERRERO, JOSÉ",
+      "player2": "CANAL SANGLÀS, NIL",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=u7zM_IiWbv4",
+      "video_title": "LIGA CATALANA 3 BANDAS 3ªDIV - SANT ADRIA (ARIAS) VS GRANOLLERS (CANAL)",
+      "match_key": "v557:c9b51e561cc2555db513ac50d8095080"
     }
   ]
 }
