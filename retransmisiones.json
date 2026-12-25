@@ -899,6 +899,32 @@
       "video_url": "https://www.youtube.com/watch?v=QSpa0atkBHE",
       "video_title": "Liga Nacional Division Honor Granollers A - Madrid Escuela Nacional",
       "match_key": "v557:26ab75c05b4312d25958a3d14489d538"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-10-10",
+      "home_team": "C.B. 2000 CERDANYOLA “A”",
+      "away_team": "C.B. MONFORTE \"C\"",
+      "verified": true,
+      "player1": "MUÑOZ MUÑOZ, PERE",
+      "player2": "CASTRO TÉLLEZ, HENRY",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=mMSbhM1urYk",
+      "video_title": "3B Cerdanyola A (Muñoz) - Monforte (Castro)",
+      "match_key": "v557:41d59872bb6fbb8c419a28f5f20eb3b9"
+    },
+    {
+      "club_id": "44",
+      "match_date": "2026-10-10",
+      "home_team": "C.B. 2000 CERDANYOLA “A”",
+      "away_team": "C.B. MONFORTE \"C\"",
+      "verified": true,
+      "player1": "MÁRQUEZ MONTES, JOSÉ MIGUEL",
+      "player2": "LOZANO VILLEGAS, MAURICIO",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=a8LkkpaGQyE",
+      "video_title": "3B Cerdanyola A (Márquez) - Monforte (Lozano)",
+      "match_key": "v557:1bb05e5428c78dfbd90c4e76da1712e0"
     }
   ]
 }
