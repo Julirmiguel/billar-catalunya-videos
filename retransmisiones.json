@@ -1258,6 +1258,58 @@
       "video_url": "https://www.youtube.com/watch?v=49yxiBiH5wU",
       "video_title": "CB Fem Mataró - CB Muro / Jugs. 4 / Liga Nacional de Billar a Tres Bandas, 2ª División",
       "verified": true
+    },
+    {
+      "club_id": "26",
+      "match_date": "2026-11-07",
+      "home_team": "C.B. ALBA",
+      "away_team": "C.B. 2000 CERDANYOLA “A”",
+      "verified": true,
+      "player1": "SANTAMARÍA BARBARÁ, JORDI",
+      "player2": "MUÑOZ MUÑOZ, PERE",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=sKVQneqb3NA",
+      "video_title": "Lliga Cat. 3B - 1ªDiv. - C.B.CERDANYOLA “A” (Muñoz, P.) - C.B.ALBA (Santamaría, J.)",
+      "match_key": "v557:93136170170fd7b38b1ec190deedec77"
+    },
+    {
+      "club_id": "26",
+      "match_date": "2026-11-07",
+      "home_team": "C.B. ALBA",
+      "away_team": "C.B. 2000 CERDANYOLA “A”",
+      "verified": true,
+      "player1": "GARCÍA OLIVA, ANTONIO MANUEL",
+      "player2": "MÁRQUEZ MONTES, JOSÉ MIGUEL",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=3tGKelIi4S4",
+      "video_title": "Lliga Cat. 3B - 1ªDiv. - C.B.CERDANYOLA “A” (Márquez, J.M.) - C.B.ALBA (García, A.)",
+      "match_key": "v557:3742ff36b351f138adc8e43930e9a720"
+    },
+    {
+      "club_id": "26",
+      "match_date": "2026-11-07",
+      "home_team": "C.B. ALBA",
+      "away_team": "C.B. 2000 CERDANYOLA “A”",
+      "verified": true,
+      "player1": "PÉREZ GARCÍA, MIGUEL",
+      "player2": "DEIBIS FERNÁNDEZ, YHOJAN",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=HJHj2wRcXSI",
+      "video_title": "Lliga Cat. 3B - 1ªDiv. - C.B.CERDANYOLA “A” (Deibis, J.) - C.B.ALBA (Pérez, M.)",
+      "match_key": "v557:c1577b921ea51fb881bc30329e4ab91f"
+    },
+    {
+      "club_id": "26",
+      "match_date": "2026-11-07",
+      "home_team": "C.B. ALBA",
+      "away_team": "C.B. 2000 CERDANYOLA “A”",
+      "verified": true,
+      "player1": "LINDO ALVARADO, ENRIC",
+      "player2": "AGUILERA TORRES, JUAN ANTONIO",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=NqQR7Iy6NBo",
+      "video_title": "Lliga Cat. 3B - 1ªDiv. - C.B.CERDANYOLA “A” (Aguilera, J.A.) - C.B.ALBA (Lindo, E.)",
+      "match_key": "v557:d0d4515816c80f64672a5dcd30ff68ac"
     }
   ]
 }
