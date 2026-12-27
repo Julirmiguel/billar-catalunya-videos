@@ -1962,6 +1962,66 @@
       "group": "A",
       "round": 6,
       "reviewed_at": "2026-12-27T18:11:13Z"
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:0b4619ef5a2a7248074090c97a69a5c1f5e02a9543aac1d44bf86e8daf5f546f",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5433",
+      "player1": "BAS PASTOR, ENRIC",
+      "player2": "LAKISZYK KOWALCZUK, OSCAR ERNESTO",
+      "video_url": "https://www.youtube.com/watch?v=A3MUi17jjhY",
+      "video_title": "II TORNEIG 600 - GRUP P - OSCAR ERNESTO LAKISZYK vs ENRIC BAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:ccb023ae2ada445509c92dd7dbd9c4cc17c97ae688824e6e6e2d940b788f28a9",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5435",
+      "player1": "ADELL CASARRAMONA, PERE",
+      "player2": "PÉREZ DONAIRE, JAVIER",
+      "video_url": "https://www.youtube.com/watch?v=yJ403iqzjk8",
+      "video_title": "II TORNEIG 600 - GRUP R - JAVIER PÉREZ vs PERE ADELL",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:352f4cb2b0d57f2714afe1d13ca43a14eaa9100a77e778d6a8e90713fa4aec5a",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5434",
+      "player1": "CALVACHE BANÚS, JORDI",
+      "player2": "GONZÁLEZ SÁNCHEZ, JOSEP LL.",
+      "video_url": "https://www.youtube.com/watch?v=AKHKsC41hEg",
+      "video_title": "II TORNEIG 600 - GRUP Q - JOSEP LLUIS GONZÁLEZ vs JORDI CALVACHE",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:128b8b7216bf9ddfdb463f4e8ad0423cadc2d5f0254284af5faa0fd67422e7e7",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5431",
+      "player1": "ALBERICH SÁNCHEZ, VICENTE",
+      "player2": "RALITA ROS, JOAN",
+      "video_url": "https://www.youtube.com/watch?v=s-VXa4tbExA",
+      "video_title": "II TORNEIG 600 - GRUP H - VICENTE ALBERICH vs JOAN RALITA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b28f38715592f659fab4c2b65f083136c3cd212be2d9ac27c8ddfd6c5d27367e",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5430",
+      "player1": "CLAPÉS MIRÓ, JORDI",
+      "player2": "MARTÍNEZ RODRÍGUEZ, JAN POOL",
+      "video_url": "https://www.youtube.com/watch?v=SqVxi3BYh74",
+      "video_title": "II TORNEIG 600 - GRUP M - JAN POOL MARTÍNEZ vs JORDI CLAPES",
+      "verified": true
     }
   ]
 }
