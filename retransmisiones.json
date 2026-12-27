@@ -1458,6 +1458,78 @@
       "video_url": "https://www.youtube.com/watch?v=Tmo5nkTUYek",
       "video_title": "II TORNEIG 600 - GRUP I - JOSEP Mª SOLÉ vs CARLOS LÓPEZ",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:71faab03d7c42d958981b9c9fec0793a2208a95f586991340449d7cab9a68d5c",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5428",
+      "player1": "ARBIOL MORERA, RAMON",
+      "player2": "AULADELL CODINA, JOSEP",
+      "video_url": "https://www.youtube.com/watch?v=4DYyXLXQy44",
+      "video_title": "II TORNEIG 600 - GRUP K - JOSEP AULADELL vs RAMON ARBIOL",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:d4b40bf13f66a1edaa07f3558f4dc6c1f402defda95618089fa36cc7bf9ef0c8",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5425",
+      "player1": "NARVAEZ SÁNCHEZ, FRANCISCO",
+      "player2": "YÁÑEZ ACUÑA, ENRIQUE",
+      "video_url": "https://www.youtube.com/watch?v=Bqi8JqjhpYw",
+      "video_title": "II TORNEIG 600 - GRUP H - ENRIQUE YÁÑEZ vs FRANCISCO NARVAEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:40d4f4ea739ac7fcb09bc5975a821250ecd0ab39e4c2692df3f3de78c71e7432",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5429",
+      "player1": "BAÑOS PIZARRO, ANTONIO",
+      "player2": "LIMONES VILLALBA, ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=mmpXINYSah0",
+      "video_title": "II TORNEIG 600 - GRUP L - ANTONIO BAÑOS vs ANTONIO LIMONES",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b52d785483fff30ef72c8691267c6543a396c3f2e03435e3b29f1a04d459f35e",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5427",
+      "player1": "CANAL SANGLÀS, NIL",
+      "player2": "PORQUERAS SABATÉ, VÍCTOR",
+      "video_url": "https://www.youtube.com/watch?v=RzZRD6XQi28",
+      "video_title": "II TORNEIG 600 - GRUP J - NIL CANAL vs VÍCTOR PORQUERAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:92f574b3ceb7b751dfa20d256a62cef4e8f4fd315becc9a9ead8b6e5ff715c04",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5426",
+      "player1": "GARCÍA SORIANO, ANTONI",
+      "player2": "LÓPEZ NAVAJAS, CARLOS",
+      "video_url": "https://www.youtube.com/watch?v=KIEARcrHwVg",
+      "video_title": "II TORNEIG 600 - GRUP I - ANTONI GARCÍA vs CARLOS LÓPEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b3cda5ecc7fc604c70e49c228aa8f708e3302c1f3c0bacd0560b2e4c52b9bc13",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5424",
+      "player1": "JUSTICIA RODRÍGUEZ, EMILIO",
+      "player2": "RODRIGUEZ JIMÉNEZ, EDUARD",
+      "video_url": "https://www.youtube.com/watch?v=0j_Qv2ZoPIA",
+      "video_title": "II TORNEIG 600 - GRUP G - EDUARD RODRIGUEZ vs EMILIO JUSTICIA",
+      "verified": true
     }
   ]
 }
