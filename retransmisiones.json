@@ -1602,6 +1602,78 @@
       "video_url": "https://www.youtube.com/watch?v=PIDaaeabk5Y",
       "video_title": "II TORNEIG 600 - GRUP I - ANTONI GARCÍA vs JOSEP Mª SOLÉ",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b49675d2ff201c5ebe82deea3e753254e85f1f4d37d46f35a6bbe402ded88c0f",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5435",
+      "player1": "ADELL CASARRAMONA, PERE",
+      "player2": "PELEGRÍN MARTÍNEZ, JORGE",
+      "video_url": "https://www.youtube.com/watch?v=2yTUF4QigL0",
+      "video_title": "II TORNEIG 600 - GRUP L - PERE ADELL vs JORGE PELEGRIN",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:0b9051fd5860b18f851863ef8777d800cc210a5c3112445222d6fa77caf21533",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5434",
+      "player1": "CALVACHE BANÚS, JORDI",
+      "player2": "GILI BERTRAL, JOAN",
+      "video_url": "https://www.youtube.com/watch?v=oPppJx8Merc",
+      "video_title": "II TORNEIG 600 - GRUP K - JORDI CALVACHE vs JOAN GILI",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:5c6cdde8d362b506dabee9ff564fad6b27368da03c6d27daf4e141bffae4d136",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5433",
+      "player1": "BASTIDA SALA, XAVIER",
+      "player2": "LAKISZYK KOWALCZUK, OSCAR ERNESTO",
+      "video_url": "https://www.youtube.com/watch?v=P4phn-WVBrA",
+      "video_title": "II TORNEIG 600 - GRUP J - XAVIER BASTIDA vs OSCAR ERNESTO LAKISZYK",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:4cf8c1e1c0ab3ef5946214be29144061b127fc48047c2c46da5de10767142539",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5432",
+      "player1": "CAMAROS SERRA, JORDI",
+      "player2": "MARTÍNEZ CORTÉS, JHONY HANS",
+      "video_url": "https://www.youtube.com/watch?v=WZUTsBElSvc",
+      "video_title": "II TORNEIG 600 - GRUP I - JHONY HANS MARTÍNEZ vs JORDI CAMAROS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:a42e9cf59d34d24d0f6f097288befd500b291af075e8ad1a80ba5a0488e4c8d7",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5431",
+      "player1": "BADIA LÓPEZ, JOAQUIM",
+      "player2": "RALITA ROS, JOAN",
+      "video_url": "https://www.youtube.com/watch?v=JIlVpXgNQIc",
+      "video_title": "II TORNEIG 600 - GRUP H - JOAN RALITA vs JOAQUIM BADIA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:52c80d6b87fa7fb6e99003e18441ff4e409f5deb5eb30a0a00eca93f04fb9482",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5430",
+      "player1": "CLAPÉS MIRÓ, JORDI",
+      "player2": "PUJOL GARCÍA, JAUME",
+      "video_url": "https://www.youtube.com/watch?v=SpOHAWHWmLc",
+      "video_title": "II TORNEIG 600 - GRUP G - JORDI CLAPÉS vs JAUME PUJOL",
+      "verified": true
     }
   ]
 }
