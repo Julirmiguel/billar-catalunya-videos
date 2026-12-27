@@ -1386,6 +1386,78 @@
       "video_url": "https://www.youtube.com/watch?v=lIcclMePjDw",
       "video_title": "Mesa 3 · Mont-roig B – Cerdanyola A",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:a9a4102faae3869fc27be2759b1488023af62eab18e94b8734cfb6ad1891aa14",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5425",
+      "player1": "CAMPOS FERNÁNDEZ, FRANCESC",
+      "player2": "NARVAEZ SÁNCHEZ, FRANCISCO",
+      "video_url": "https://www.youtube.com/watch?v=MhiEQlWPtjA",
+      "video_title": "II TORNEIG 600 - GRUP H - FRANCESC CAMPOS vs FRANCISCO NARVAEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:bec5c1f870f5bbfc7e87e839ae7a9c44e8db4547801c76d37c50c8fe3b5c8f19",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5424",
+      "player1": "JOSÉ TORRISCO, ENRIQUE",
+      "player2": "JUSTICIA RODRÍGUEZ, EMILIO",
+      "video_url": "https://www.youtube.com/watch?v=lTS38mZF8Mw",
+      "video_title": "II TORNEIG 600 - GRUP G - EMILIO JUSTICIA vs ENRIQUE JOSÉ TORRISCO",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:5d1d45fa8a5880c822dc0ea95d814998991a27c441558cf051088eedcdeb4d11",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5429",
+      "player1": "BAÑOS PIZARRO, ANTONIO",
+      "player2": "JOU MORA, FERRÀN",
+      "video_url": "https://www.youtube.com/watch?v=MBbyGGjVul8",
+      "video_title": "II TORNEIG 600 - GRUP L - FERRÁN JOU vs ANTONIO BAÑOS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:d19bcddf9217977f137337e0169859c81e80da592a4c52d5bb26a92774ded2b5",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5428",
+      "player1": "AULADELL CODINA, JOSEP",
+      "player2": "MAGDALENO CARREÑO, ANTONI",
+      "video_url": "https://www.youtube.com/watch?v=AdNLsbHtlzg",
+      "video_title": "II TORNEIG 600 - GRUP K - JOSEP AULADELL vs ANTONI MAGDALENO",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:3a65198df62936cd0e13b66d80b095dfcde5aab592652c46c0851c6a3e6b0f9f",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5427",
+      "player1": "CANAL SANGLÀS, NIL",
+      "player2": "FERNÁNDEZ BARRAGAN, JORGE",
+      "video_url": "https://www.youtube.com/watch?v=ml2xWbCkdhw",
+      "video_title": "II TORNEIG 600 - GRUP J - JORGE FERNÁNDEZ vs NIL CANAL",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:123c26b542d07c528b717697154d856e958a652c3c747b5d6e0c01bfb509b094",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5426",
+      "player1": "LÓPEZ NAVAJAS, CARLOS",
+      "player2": "SOLÉ MARSIÑACH, JOSEP MARIA",
+      "video_url": "https://www.youtube.com/watch?v=Tmo5nkTUYek",
+      "video_title": "II TORNEIG 600 - GRUP I - JOSEP Mª SOLÉ vs CARLOS LÓPEZ",
+      "verified": true
     }
   ]
 }
