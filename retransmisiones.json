@@ -1674,6 +1674,66 @@
       "video_url": "https://www.youtube.com/watch?v=SpOHAWHWmLc",
       "video_title": "II TORNEIG 600 - GRUP G - JORDI CLAPÉS vs JAUME PUJOL",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:6172e319a8e29614a27e7ca006566fa6bc5c4824fe116258d43701bd984cade9",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5434",
+      "player1": "GILI BERTRAL, JOAN",
+      "player2": "GONZÁLEZ SÁNCHEZ, JOSEP LL.",
+      "video_url": "https://www.youtube.com/watch?v=y2jwrVrnX7A",
+      "video_title": "II TORNEIG 600 - GRUP Q - JOSEP LLUIS GONZÁLEZ vs JOAN GILI",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:585792f50eea6b6884bde7dd07f8951d058eaf92d4cfbd66bdcab8aa9c79b1fb",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5435",
+      "player1": "PELEGRÍN MARTÍNEZ, JORGE",
+      "player2": "PÉREZ DONAIRE, JAVIER",
+      "video_url": "https://www.youtube.com/watch?v=g6jfg9U2TLA",
+      "video_title": "II TORNEIG 600 - GRUP R - JAVIER PÉREZ vs JORGE PELEGRIN",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:c3d03bbd8b32f3e9c323b7a487caeb5c1cb7f97b32dd8735830cef3205c6aa57",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5433",
+      "player1": "BAS PASTOR, ENRIC",
+      "player2": "BASTIDA SALA, XAVIER",
+      "video_url": "https://www.youtube.com/watch?v=-YedCrFPsyE",
+      "video_title": "II TORNEIG 600 - GRUP P - XAVIER BASTIDA vs ENRIC BAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:64f40dc524e64769f39838811f78d5d5e73af34f2201b36d00d09b308253d6ad",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5430",
+      "player1": "MARTÍNEZ RODRÍGUEZ, JAN POOL",
+      "player2": "PUJOL GARCÍA, JAUME",
+      "video_url": "https://www.youtube.com/watch?v=EkGn-JvQ-08",
+      "video_title": "II TORNEIG 600 - GRUP M - JAN POOL MARTÍNEZ vs JAUME PUJOL",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:a42e9cf59d34d24d0f6f097288befd500b291af075e8ad1a80ba5a0488e4c8d7",
+      "club_id": "40",
+      "match_date": "2026-12-27",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5431",
+      "player1": "BADIA LÓPEZ, JOAQUIM",
+      "player2": "RALITA ROS, JOAN",
+      "video_url": "https://www.youtube.com/watch?v=0s3MbS5b6n0",
+      "video_title": "II TORNEIG 600 - GRUP H - JOAN RALITA vs JOAQUIM BADIA",
+      "verified": true
     }
   ]
 }
