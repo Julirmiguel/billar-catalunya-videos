@@ -3494,6 +3494,42 @@
       "video_url": "https://www.youtube.com/watch?v=RvQhXW-cJp8",
       "video_title": "II TORNEIG 600 - GRUP W - JOSÉ MARIA GÁLVEZ vs JOSEP VILA",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:c2b04b71eaa1684562cce9882657fadfa0694a089b012a8809c05d61513b8700",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5437",
+      "player1": "CORDÓN SOSA, JUAN",
+      "player2": "LÓPEZ PEÑARETE, JULIAN ALBERTO",
+      "video_url": "https://www.youtube.com/watch?v=vzdzXeICZz4",
+      "video_title": "II TORNEIG 600 - GRUP T - JUAN CORDÓN vs JULIAN ALBERTO LÓPEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:8d256456d6a0851fd2828c18186b8b47c13e1796cebaa545707d8b0b8f8ccc6e",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5441",
+      "player1": "CARBONELL ROGER, GUILLEM",
+      "player2": "MARÍN ROMERA, FELICIÀ",
+      "video_url": "https://www.youtube.com/watch?v=1xPXxB-RnKQ",
+      "video_title": "II TORNEIG 600 - GRUP X - GUILLEM CARBONELL vs FELICIÁ MARÍN",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:75095cd3762216f3e7da380feb14585ca8aaae77eb3cc0e7902f8cf7c1d91791",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5438",
+      "player1": "GARCÍA MARTÍNEZ, MANUEL",
+      "player2": "VILASECA PERRAMON, JORDI",
+      "video_url": "https://www.youtube.com/watch?v=NKpXnC0Aus0",
+      "video_title": "II TORNEIG 600 - GRUP U - MANUEL GARCÍA vs JORDI VILASECA",
+      "verified": true
     }
   ]
 }
