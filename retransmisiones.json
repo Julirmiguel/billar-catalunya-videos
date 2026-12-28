@@ -3374,6 +3374,66 @@
       "video_url": "https://www.youtube.com/watch?v=-iNerkljcVw",
       "video_title": "II TORNEIG 600 - GRUP T - ISAAC PUIG vs JUAN CORDÓN",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:c9b1d764097435d84c6675ed5550b05230af399247dfd804675922c97156acef",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5436",
+      "player1": "BARGALLO JAUME, JOSEP",
+      "player2": "ROCHA VERA, JEFERSON",
+      "video_url": "https://www.youtube.com/watch?v=qE3tbnU_CZE",
+      "video_title": "II TORNEIG 600 - GRUP S - JEFERSON ROCHA vs JOSEP BARGALLO",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:6665af9fdb79c79f7c50fb52c86572c01e1772e4ef3c7ace41d2d53cacf69e42",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5441",
+      "player1": "CARBONELL ROGER, GUILLEM",
+      "player2": "PÉREZ REQUENA, JOSÉ ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=qplM4HQa3Sc",
+      "video_title": "II TORNEIG 600 - GRUP X - GUILLEM CARBONELL vs JOSÉ ANTONIO PÉREZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:7ce8520041a5032395bcaf99c9e51eda794fcc344eac7e659584b0c8cc4149fc",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5439",
+      "player1": "GÓMEZ PÉREZ, ARTURO",
+      "player2": "RAMIREZ MATEOS, EDUARD",
+      "video_url": "https://www.youtube.com/watch?v=7Arm73iNzzw",
+      "video_title": "II TORNEIG 600 - GRUP V - EDUARD RAMIREZ vs ARTURO GÓMEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:4b9b40ac4a3023b0c4808e515082e41b40c1d19e68ce4ea14e001b452f6c2794",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5438",
+      "player1": "CAMPS ESTELA, RAMON",
+      "player2": "GARCÍA MARTÍNEZ, MANUEL",
+      "video_url": "https://www.youtube.com/watch?v=rXY13acXa4Q",
+      "video_title": "II TORNEIG 600 - GRUP U - MANUEL GÁRCIA vs RAMON CAMPS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:cb1067c72b0a2cc935e112e0790c882e028bfc4be315670368f08f60c064180d",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5437",
+      "player1": "LÓPEZ PEÑARETE, JULIAN ALBERTO",
+      "player2": "PUIG LATRE, ISAAC",
+      "video_url": "https://www.youtube.com/watch?v=d10lVsecMRE",
+      "video_title": "II TORNEIG 600 - GRUP T - ISAAC PUIG vs JULIAN ALBERTO LÓPEZ",
+      "verified": true
     }
   ]
 }
