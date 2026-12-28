@@ -3650,6 +3650,30 @@
       "video_url": "https://www.youtube.com/watch?v=v60h6uja-lY",
       "video_title": "II TORNEIG 600 - GRUP AC - LAUREÀ GIMÉNEZ vs JOSÉ SERRANO",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:402965de07f32a33551260650cc36bef7f2179f29ac755175e75899f2414cfb1",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5423",
+      "player1": "GÓMEZ AMETLLER, ALBERT",
+      "player2": "SISTANÉ PLANELLA, JAUME",
+      "video_url": "https://www.youtube.com/watch?v=srY7RgMVk50",
+      "video_title": "II TORNEIG 600 - GRUP F - ALBERT GÓMEZ vs JAUME SISTANÉ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:550da4ffc4239b8a0edd1afd95943a3525db390af07ca4c56cfde20f70a13fac",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5419",
+      "player1": "DEIBIS FERNÁNDEZ, YHOJAN",
+      "player2": "LEÓN PUIG, ESTEBAN",
+      "video_url": "https://www.youtube.com/watch?v=loPbwdZOKrw",
+      "video_title": "II TORNEIG 600 - GRUP B - YHOJAN DEIBIS vs ESTEBAN LÉON",
+      "verified": true
     }
   ]
 }
