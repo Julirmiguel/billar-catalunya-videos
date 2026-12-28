@@ -3249,6 +3249,19 @@
       "video_url": "https://www.youtube.com/watch?v=SqVxi3BYh74",
       "video_title": "II TORNEIG 600 - GRUP M - JAN POOL MARTÍNEZ vs JORDI CLAPES",
       "verified": true
+    },
+    {
+      "club_id": "3",
+      "match_date": "2026-12-20",
+      "home_team": "C.B. SANTS \"A\"",
+      "away_team": "C.B. LLINARS",
+      "verified": true,
+      "player1": "VARELA LOSADA, FRANCESC",
+      "player2": "MARTÍN TOVAR, FRANCISCO",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=G52SnjsI9Zk",
+      "video_title": "LL4M HONOR Q47/2 J5 C.B. SANTS A - LLINARS VARELA - MARTÍN",
+      "match_key": "v557:8f018499dcf58da6a3e7f2fd27838aa6"
     }
   ]
 }
