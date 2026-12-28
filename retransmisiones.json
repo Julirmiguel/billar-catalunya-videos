@@ -3590,6 +3590,66 @@
       "video_url": "https://www.youtube.com/watch?v=17Ic0k4ad9o",
       "video_title": "II TORNEIG 600 - GRUP V - ANTONIO SÁNCHEZ vs ESTEBAN LEÓN",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:402965de07f32a33551260650cc36bef7f2179f29ac755175e75899f2414cfb1",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5423",
+      "player1": "GÓMEZ AMETLLER, ALBERT",
+      "player2": "SISTANÉ PLANELLA, JAUME",
+      "video_url": "https://www.youtube.com/watch?v=Sw9ODQD3dn8",
+      "video_title": "II TORNEIG 600 - GRUP F - ALBERT GÓMEZ vs JAUME SISTANÉ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b13c1d6f53a74c032ddd179804c8545aaba76a04540ec0cf39c69e8c4549a7a6",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5444",
+      "player1": "ARMENGOL BERTRAN, JORDI",
+      "player2": "GRIS PERALBA, TONI",
+      "video_url": "https://www.youtube.com/watch?v=WHC-wtPzGr4",
+      "video_title": "II TORNEIG 600 - GRUP AA - JORDI ARMENGOL vs TONI GRIS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:64a5048eac657ca7373dcbda0cd0d93e87619e2c11e004e591fdf3d44732279b",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5419",
+      "player1": "DEIBIS FERNÁNDEZ, YHOJAN",
+      "player2": "SÁNCHEZ ROSO, ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=gJXidjM8yHk",
+      "video_title": "II TORNEIG 600 - GRUP B - YHOJAN DEIBIS vs ANTONIO SÁNCHEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:16557abec76cb288edec2427e98ad6727b4c9a9f5091f608db58e13434757cfb",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5443",
+      "player1": "GÓMEZ NIÑO, DANIEL",
+      "player2": "ORTEGA DIAZ, ALBERTO",
+      "video_url": "https://www.youtube.com/watch?v=cGM6V_ySxZ4",
+      "video_title": "II TORNEIG 600 - GRUP Z - ALBERTO ORTEGA vs DANIEL GÓMEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:130105f810f4780c068845652b5060846a975d373d781dfb2eb9fb230db63f48",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5446",
+      "player1": "GIMÉNEZ FIGUERA, LAUREÀ",
+      "player2": "SERRANO CHAMORRO, JOSÉ",
+      "video_url": "https://www.youtube.com/watch?v=v60h6uja-lY",
+      "video_title": "II TORNEIG 600 - GRUP AC - LAUREÀ GIMÉNEZ vs JOSÉ SERRANO",
+      "verified": true
     }
   ]
 }
