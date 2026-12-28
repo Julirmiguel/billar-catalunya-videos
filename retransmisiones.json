@@ -3434,6 +3434,66 @@
       "video_url": "https://www.youtube.com/watch?v=d10lVsecMRE",
       "video_title": "II TORNEIG 600 - GRUP T - ISAAC PUIG vs JULIAN ALBERTO LÓPEZ",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:08f42f0f2214cc506a362779824b38a728857fe67cd2f02795d2d0483d08d97b",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5436",
+      "player1": "BARGALLO JAUME, JOSEP",
+      "player2": "RODRIGUEZ DIAZ, JOAN MANEL",
+      "video_url": "https://www.youtube.com/watch?v=tM6tSJUs6G0",
+      "video_title": "II TORNEIG 600 - GRUP S - JOAN MANEL RODRÍGUEZ vs JOSEP BARGALLO",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:01aeb62f97bcb3ff6ff7e4b49fb5b5e58cad74962d91b3f6773a99a100d7f07f",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5439",
+      "player1": "GÓMEZ PÉREZ, ARTURO",
+      "player2": "VILLACAMPA DE LA CRUZ, VÍCTOR M.",
+      "video_url": "https://www.youtube.com/watch?v=Je5acCwMQSM",
+      "video_title": "II TORNEIG 600 - GRUP V - VICTOR MANUEL VILLACAMPA vs ARTURO GÓMEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:5949ae5e8362627822151a113c2a46b110b3fdd4b8d17bd40ca02415edc26068",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5440",
+      "player1": "GÁLVEZ PAREJO, JOSÉ MARÍA",
+      "player2": "POTENCIANO ORTEGA, CARLES",
+      "video_url": "https://www.youtube.com/watch?v=7pnp-4fz4ag",
+      "video_title": "II TORNEIG 600 - GRUP W - CARLES POTENCIANO vs JOSÉ Mª GALVEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:71938c41f5f175fd4219662197d060f48d5209eb4e13ae20a33bfe41896e5a3c",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5440",
+      "player1": "POTENCIANO ORTEGA, CARLES",
+      "player2": "VILA CLOPES, JOSEP",
+      "video_url": "https://www.youtube.com/watch?v=EAD2Qz0UCPU",
+      "video_title": "II TORNEIG 600 - GRUP W - CARLES POTENCIANO vs JOSEP VILA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:2557c1eb157134ce6aedf478531a1ce656acaa47cdd981bba616bc12e0727f35",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5440",
+      "player1": "GÁLVEZ PAREJO, JOSÉ MARÍA",
+      "player2": "VILA CLOPES, JOSEP",
+      "video_url": "https://www.youtube.com/watch?v=RvQhXW-cJp8",
+      "video_title": "II TORNEIG 600 - GRUP W - JOSÉ MARIA GÁLVEZ vs JOSEP VILA",
+      "verified": true
     }
   ]
 }
