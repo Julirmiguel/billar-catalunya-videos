@@ -3314,6 +3314,66 @@
       "video_url": "https://www.youtube.com/watch?v=0e5X98PWm34",
       "video_title": "LIGA CATALAN 4 MODALIDADES HONOR - SANT ADRIA (MONTES) VS CERVERA B (LONGARON)",
       "match_key": "v557:80836ab63ccf92d4117138967c7e0264"
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:6466a514ec0097cbdd2bee2eb3c39fcff37fbbbc1b65fbfd58b9562080cc04fd",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5436",
+      "player1": "ROCHA VERA, JEFERSON",
+      "player2": "RODRIGUEZ DIAZ, JOAN MANEL",
+      "video_url": "https://www.youtube.com/watch?v=RsuqxE2zWkI",
+      "video_title": "II TORNEIG 600 - GRUP S - JEFERSON ROCHA vs JOAN MANEL RODRÍGUEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:2514f65dda5d94850cb1e48f30f4b61c6359f2e1b58aaeaa56321d47ce83b311",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5441",
+      "player1": "MARÍN ROMERA, FELICIÀ",
+      "player2": "PÉREZ REQUENA, JOSÉ ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=sjn55FmNT0g",
+      "video_title": "II TORNEIG 600 - GRUP X - FELICIÁ MARÍN vs JOSÉ ANTONIO PÉREZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:39e513bf06706ca727556c3f1d625a43ac45f1183183f234f4e194d579502cea",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5439",
+      "player1": "RAMIREZ MATEOS, EDUARD",
+      "player2": "VILLACAMPA DE LA CRUZ, VÍCTOR M.",
+      "video_url": "https://www.youtube.com/watch?v=LVLq2gBSRxo",
+      "video_title": "II TORNEIG 600 - GRUP V - EDUARD RAMIREZ vs VICTOR M. VILLACAMPA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:bf8c2ad69ac7bfb78441846add26c9040fb654e650bba549d3e50a45d0d1114a",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5438",
+      "player1": "CAMPS ESTELA, RAMON",
+      "player2": "VILASECA PERRAMON, JORDI",
+      "video_url": "https://www.youtube.com/watch?v=YaT4BRDbqQM",
+      "video_title": "II TORNEIG 600 - GRUP U - JORDI VILASECA vs RAMON CAMPS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:323d27553b4c7b6d6e630864419839a9be23c8179621b0f5783f981cb757a902",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5437",
+      "player1": "CORDÓN SOSA, JUAN",
+      "player2": "PUIG LATRE, ISAAC",
+      "video_url": "https://www.youtube.com/watch?v=-iNerkljcVw",
+      "video_title": "II TORNEIG 600 - GRUP T - ISAAC PUIG vs JUAN CORDÓN",
+      "verified": true
     }
   ]
 }
