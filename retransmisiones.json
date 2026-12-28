@@ -3262,6 +3262,58 @@
       "video_url": "https://www.youtube.com/watch?v=G52SnjsI9Zk",
       "video_title": "LL4M HONOR Q47/2 J5 C.B. SANTS A - LLINARS VARELA - MARTÍN",
       "match_key": "v557:8f018499dcf58da6a3e7f2fd27838aa6"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-20",
+      "home_team": "C.B. SANT ADRIÀ \"A\"",
+      "away_team": "S.B. CASAL CERVERA \"B\"",
+      "verified": true,
+      "player1": "PALLISA GONZÁLEZ, JOSEP",
+      "player2": "SUAU PUIG, FRANCESC",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=NH9vMZBbSj8",
+      "video_title": "LIGA CATALAN 4 MODALIDADES HONOR - SANT ADRIA (PALLISA) VS CERVERA B (SUAU)",
+      "match_key": "v557:e4dd1aba77780b4ea60355e836da0425"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-20",
+      "home_team": "C.B. SANT ADRIÀ \"A\"",
+      "away_team": "S.B. CASAL CERVERA \"B\"",
+      "verified": true,
+      "player1": "PÉREZ VIÑA, MANUEL",
+      "player2": "RIUS PIQUÉ, XAVIER",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=KfeJ3iqLgfI",
+      "video_title": "LIGA CATALAN 4 MODALIDADES HONOR - SANT ADRIA (PEREZ) VS CERVERA B (RIUS)",
+      "match_key": "v557:b51df3e94e5040e62a55264df23b8f13"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-20",
+      "home_team": "C.B. SANT ADRIÀ \"A\"",
+      "away_team": "S.B. CASAL CERVERA \"B\"",
+      "verified": true,
+      "player1": "HERNÁNDEZ LÓPEZ, JONATAN",
+      "player2": "SERRANO FERNÁNDEZ, JORDI",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=t7gVURSNfiI",
+      "video_title": "LIGA CATALAN 4 MODALIDADES HONOR - SANT ADRIA (J. HERNANDEZ) VS CERVERA B (J. SERRANO)",
+      "match_key": "v557:4e5f9af945badc257d2a803e923c1591"
+    },
+    {
+      "club_id": "10",
+      "match_date": "2026-12-20",
+      "home_team": "C.B. SANT ADRIÀ \"A\"",
+      "away_team": "S.B. CASAL CERVERA \"B\"",
+      "verified": true,
+      "player1": "MONTES MONFERRER, ANTONIO",
+      "player2": "LONGARÓN CALLE, ANTONI G.",
+      "scope": "match",
+      "video_url": "https://www.youtube.com/watch?v=0e5X98PWm34",
+      "video_title": "LIGA CATALAN 4 MODALIDADES HONOR - SANT ADRIA (MONTES) VS CERVERA B (LONGARON)",
+      "match_key": "v557:80836ab63ccf92d4117138967c7e0264"
     }
   ]
 }
