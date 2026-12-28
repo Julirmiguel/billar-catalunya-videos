@@ -3530,6 +3530,66 @@
       "video_url": "https://www.youtube.com/watch?v=NKpXnC0Aus0",
       "video_title": "II TORNEIG 600 - GRUP U - MANUEL GARCÍA vs JORDI VILASECA",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:18da7ed813aabbfe8d7d45053e75f7ffcddb0966dc59da5204daf44c68640194",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5444",
+      "player1": "ARMENGOL BERTRAN, JORDI",
+      "player2": "RIBAS TORRES, PERE",
+      "video_url": "https://www.youtube.com/watch?v=qPwlpd-tOJ8",
+      "video_title": "II TORNEIG 600 - GRUP U - JORDI ARMENGOL vs PERE RIBAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:a7e1298cdc3b8474fbfdcc3a1fe6c4a6d7c01a6c58eb88f62bfc5a6435cee692",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5443",
+      "player1": "GÓMEZ NIÑO, DANIEL",
+      "player2": "MIRÓ GINÉ, JOAQUIM",
+      "video_url": "https://www.youtube.com/watch?v=4OIDzLQfGzc",
+      "video_title": "II TORNEIG 600 - GRUP T - JOAQUIM MIRÓ vs DANIEL GÓMEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:122e364301a81e6afbf67002f693d048e1f914b29fb2df327bfd3f5e3ebc6855",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5423",
+      "player1": "NORIA SILVESTRE, JOAQUIM",
+      "player2": "SISTANÉ PLANELLA, JAUME",
+      "video_url": "https://www.youtube.com/watch?v=07ZLvc7cXvI",
+      "video_title": "II TORNEIG 600 - GRUP S - JOAQUIM NORIA vs JAUME SISTANÉ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:2517348d8b608f7ad4e33501f9f3bcdaa007e1ad9ac1b0d3a53440019a13c74b",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5447",
+      "player1": "CHUECOS ENRIQUEZ, LUIS",
+      "player2": "SAURÍ RABAT, JOAN",
+      "video_url": "https://www.youtube.com/watch?v=71XhVSkshMw",
+      "video_title": "II TORNEIG 600 - GRUP X - JOAN SAURÍ vs LUIS CHUECOS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:595afad5949942ede10876c864b7c233f77b4183f2c9ee9389934bdfa2a79559",
+      "club_id": "40",
+      "match_date": "2026-12-28",
+      "fcb_source": "/frontend/individuals/partides-grup/225/474/836/5419",
+      "player1": "LEÓN PUIG, ESTEBAN",
+      "player2": "SÁNCHEZ ROSO, ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=17Ic0k4ad9o",
+      "video_title": "II TORNEIG 600 - GRUP V - ANTONIO SÁNCHEZ vs ESTEBAN LEÓN",
+      "verified": true
     }
   ]
 }
