@@ -3902,6 +3902,30 @@
       "video_url": "https://www.youtube.com/watch?v=X-yW0MWPIYs",
       "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - PERE ADELL vs JORDI GASSÓ",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:e764fdf9c6f5a23fbc592aa4bd7f6165f33e051c7a3369e0f4787f2291e40fdf",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "MIRÓ GINÉ, JOAQUIM",
+      "player2": "LÓPEZ PEÑARETE, JULIAN ALBERTO",
+      "video_url": "https://www.youtube.com/watch?v=VPYm6OhW9tI",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - JULIAN LÓPEZ vs JOAQUIM MIRÓ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:e48db356dc7091eb3d12f6bf2cc3609fae79e027ad11e5311d9b135c12b09ff3",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "CARBONELL ROGER, GUILLEM",
+      "player2": "ALBERICH SÁNCHEZ, VICENTE",
+      "video_url": "https://www.youtube.com/watch?v=PgAlelgVxKI",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - VICENTE ALBERICH vs GUILLEM CARBONELL",
+      "verified": true
     }
   ]
 }
