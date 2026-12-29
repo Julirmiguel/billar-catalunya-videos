@@ -3866,6 +3866,30 @@
       "video_url": "https://www.youtube.com/watch?v=cKlutj0BkO8",
       "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JORDI GASSÓ vs LUIS CHUECOS",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:e2437dec4e6d79ce4d0eaa107916e68d55e3ae6858b7cfeee3d47f5407601149",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "VÍLCHEZ PARDO, FRANCISCO",
+      "player2": "LOZANO DE LA TORRE, MANEL",
+      "video_url": "https://www.youtube.com/watch?v=H44baFrmYFk",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - FRANCISCO VÍLCHEZ vs MANEL LOZANO",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:55e533bb86c6853c925f92f1dc3fe870c3ee66d7b031926fd4993c6b5d5d80ca",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "ALBERICH SÁNCHEZ, VICENTE",
+      "player2": "CALVACHE BANÚS, JORDI",
+      "video_url": "https://www.youtube.com/watch?v=lyhZzq03d4c",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - VICENTE ALBERICH vs JORDI CALVACHE",
+      "verified": true
     }
   ]
 }
