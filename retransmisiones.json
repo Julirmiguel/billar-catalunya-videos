@@ -3698,6 +3698,30 @@
       "video_url": "https://www.youtube.com/watch?v=fRmprDyVs68",
       "video_title": "II TORNEIG 600 - GRUP AA - PERE RIBAS vs TONI GRIS",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:21535beb6b6cb09e932330ec19101f91bb2e3b4660b761b095143e2d2f2c18a6",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "ARBIOL MORERA, RAMON",
+      "player2": "TORRENTS CASAS, SERGI",
+      "video_url": "https://www.youtube.com/watch?v=Id1dBMOie4k",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - SERGI TORRENTS vs RAMÓN ARBIOL",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:9a208bfc0846c638f4e7e9a50f3f6e762a525064147825bfac0699a6d33fbbe9",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "RODRIGUEZ JIMÉNEZ, EDUARD",
+      "player2": "GRIS PERALBA, TONI",
+      "video_url": "https://www.youtube.com/watch?v=n6DYoOprfKg",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - EDUARD RODRÍGUEZ vs TONI GRIS",
+      "verified": true
     }
   ]
 }
