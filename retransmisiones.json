@@ -3890,6 +3890,18 @@
       "video_url": "https://www.youtube.com/watch?v=lyhZzq03d4c",
       "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - VICENTE ALBERICH vs JORDI CALVACHE",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:0858abb21729ac2ac3c0a98d3257af6a06dffe5d964bb541ea033165981489dd",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "GASSÓ CHUMILLAS, JORDI",
+      "player2": "ADELL CASARRAMONA, PERE",
+      "video_url": "https://www.youtube.com/watch?v=X-yW0MWPIYs",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - PERE ADELL vs JORDI GASSÓ",
+      "verified": true
     }
   ]
 }
