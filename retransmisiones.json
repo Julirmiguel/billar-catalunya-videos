@@ -3734,6 +3734,78 @@
       "video_url": "https://www.youtube.com/watch?v=7F2is3KblPw",
       "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JUAN ANTONIO AGUILERA vs GUILLEM CARBONELL",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:a8c9f2406197808ff08b968cb6e34f81f04c209e4823d645924049076d465b79",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GÁLVEZ PAREJO, JOSÉ MARÍA",
+      "player2": "NORIA SILVESTRE, JOAQUIM",
+      "video_url": "https://www.youtube.com/watch?v=yZorMXZLN1Q",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JOSÉ MARÍA GÁLVEZ vs JOAQUIM NORIA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:29475c78914935ca21ec49f6752230e4c8ab07b3663aafae3216bb1f0f162568",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "BAS PASTOR, ENRIC",
+      "player2": "MARÍN VICIOSO, BARTOLOMÉ",
+      "video_url": "https://www.youtube.com/watch?v=YT0hJ2rQvKs",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - BARTOLOMÉ MARIN vs ENRIC BAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b0b99503026c507af6d4c1299dbad20a53bb8e1037eafb84b9875ce911166496",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GARCÍA SORIANO, ANTONI",
+      "player2": "ORELLANA CUBEROS, JUAN DIEGO",
+      "video_url": "https://www.youtube.com/watch?v=IP1VThpGPPw",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - ANTONI GARCÍA SORIANO vs JUAN DIEGO ORELLANA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b67b0fea2eaee4b701fa0a84beec0a2c23563cf95566661ee169a37a47d56121",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GONZÁLEZ SÁNCHEZ, JOSEP LL.",
+      "player2": "LIMONES VILLALBA, ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=lvDURBTLsZw",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - ANTONIO LIMONES vs JOSEP LLUÍS GONZÁLEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b67b0fea2eaee4b701fa0a84beec0a2c23563cf95566661ee169a37a47d56121",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GONZÁLEZ SÁNCHEZ, JOSEP LL.",
+      "player2": "LIMONES VILLALBA, ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=q4b7WEjyd0A",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - ANTONIO LIMONES vs JOSEP LLUÍS GONZÁLEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b8afb8e4d72f8bf73f3f31fe478fa178b39e6b3e213030903b0fa08863138628",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "MIRÓ GINÉ, JOAQUIM",
+      "player2": "PÉREZ DONAIRE, JAVIER",
+      "video_url": "https://www.youtube.com/watch?v=OtmzVIOKA58",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JOAQUIM MIRÓ vs JAVIER PÉREZ",
+      "verified": true
     }
   ]
 }
