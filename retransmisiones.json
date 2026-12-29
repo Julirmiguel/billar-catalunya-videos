@@ -3926,6 +3926,42 @@
       "video_url": "https://www.youtube.com/watch?v=PgAlelgVxKI",
       "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - VICENTE ALBERICH vs GUILLEM CARBONELL",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:4c22ff1fc8761fa4a5460f930125c5b95a7df35c6a712ee92c8c547894a275aa",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "NORIA SILVESTRE, JOAQUIM",
+      "player2": "TORRENTS CASAS, SERGI",
+      "video_url": "https://www.youtube.com/watch?v=YUJoIhxh_E8",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - SERGI TORRENTS vs JOAQUIM NORIA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:5a1068c8d1a3478a7480d52080783dbb265c1c663928e6bd6e9369a08781be1c",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "GONZÁLEZ SÁNCHEZ, JOSEP LL.",
+      "player2": "MARTÍNEZ RODRÍGUEZ, JAN POOL",
+      "video_url": "https://www.youtube.com/watch?v=EaZZXvZgof4",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - JOSEP LLUIS GONZÁLEZ vs JAN POOL MARTÍNEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:d68414fe83a540baf5e4f04f2032782a8ac9132bbc66a023afe3e1a5314b2ada",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1216",
+      "player1": "VILASECA PERRAMON, JORDI",
+      "player2": "GRIS PERALBA, TONI",
+      "video_url": "https://www.youtube.com/watch?v=ggsQQJrCl10",
+      "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - JORDI VILASECA vs TONI GRIS",
+      "verified": true
     }
   ]
 }
