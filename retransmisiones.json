@@ -3962,6 +3962,42 @@
       "video_url": "https://www.youtube.com/watch?v=ggsQQJrCl10",
       "video_title": "II TORNEIG 600 (VUITENS DE FINAL) - JORDI VILASECA vs TONI GRIS",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:08283511a275be1ed86fbcdd75bd42e57847dbef62ccfb8157ac3ed6592fa058",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1217",
+      "player1": "MARTÍNEZ RODRÍGUEZ, JAN POOL",
+      "player2": "GARCÍA SORIANO, ANTONI",
+      "video_url": "https://www.youtube.com/watch?v=5-VYTM-0TII",
+      "video_title": "II TORNEIG 600 (CUARTS DE FINAL) - JAN POOL MARTÍNEZ vs ANTONI GARCÍA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:aa7cdcb168dc133ff06cd7a08463da559e972657d23cc7c2ce95dad5d1c5f372",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1217",
+      "player1": "TORRENTS CASAS, SERGI",
+      "player2": "VILASECA PERRAMON, JORDI",
+      "video_url": "https://www.youtube.com/watch?v=cW8-1p3grHs",
+      "video_title": "II TORNEIG 600 (CUARTS DE FINAL) - SERGI TORRENTS vs JORDI VILASECA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:de7253ee074447cb0d8383dde9dc83a7cfbb12ca327306be9c353304067b3540",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1217",
+      "player1": "GASSÓ CHUMILLAS, JORDI",
+      "player2": "ALBERICH SÁNCHEZ, VICENTE",
+      "video_url": "https://www.youtube.com/watch?v=MHV5SqrhZd0",
+      "video_title": "II TORNEIG 600 (CUARTS DE FINAL) - JORDI GASSÓ vs VICENTE ALBERICH",
+      "verified": true
     }
   ]
 }
