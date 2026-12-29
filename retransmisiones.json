@@ -3722,6 +3722,18 @@
       "video_url": "https://www.youtube.com/watch?v=n6DYoOprfKg",
       "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - EDUARD RODRÍGUEZ vs TONI GRIS",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:76f85f48d79718fd6c65c2d076a338ae839fa75433f939647c2e6a199401ebb0",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "CARBONELL ROGER, GUILLEM",
+      "player2": "AGUILERA TORRES, JUAN ANTONIO",
+      "video_url": "https://www.youtube.com/watch?v=7F2is3KblPw",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JUAN ANTONIO AGUILERA vs GUILLEM CARBONELL",
+      "verified": true
     }
   ]
 }
