@@ -3806,6 +3806,66 @@
       "video_url": "https://www.youtube.com/watch?v=OtmzVIOKA58",
       "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JOAQUIM MIRÓ vs JAVIER PÉREZ",
       "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:073df75a341968493b7291ee27e449935e31d4cd0ac0b86edcc005331ad57348",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "BONET PASCUAL, CÉSAR",
+      "player2": "MARTÍNEZ RODRÍGUEZ, JAN POOL",
+      "video_url": "https://www.youtube.com/watch?v=UI9y_8-ZWH4",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JAN POOL MARTÍNEZ vs CESAR BONET",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:9a29003581afc2e27cd557b12d8b4e23ca0be174e1d8fc11e6bd64e9045244d3",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GÓMEZ PÉREZ, ARTURO",
+      "player2": "ROCHA VERA, JEFERSON",
+      "video_url": "https://www.youtube.com/watch?v=b7mZW2Z7PXk",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - ARTURO GÓMEZ vs JEFERSON ROCHA",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:b21c6a6175ee519a315a5035d5878e409736d9d2044839b7932d44b1229d0c63",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "PORQUERAS SABATÉ, VÍCTOR",
+      "player2": "VILASECA PERRAMON, JORDI",
+      "video_url": "https://www.youtube.com/watch?v=kj_bXGbJ2c8",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JORDI VILASECA vs VÍCTOR PORQUERAS",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:5cb94850af240ddaeb20fac16c65402975c597252a591b20dddd6813011302a7",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "LÓPEZ PEÑARETE, JULIAN ALBERTO",
+      "player2": "GIMÉNEZ FIGUERA, LAUREÀ",
+      "video_url": "https://www.youtube.com/watch?v=gr8CRMQY9qg",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JULIAN ALBERTO LÓPEZ vs LAUREÀ GIMÉNEZ",
+      "verified": true
+    },
+    {
+      "scope": "individual",
+      "match_key": "individual:cb58def4be9c3cfc6897d52f2628ba160ea59f588a3918359a178102b58346e1",
+      "club_id": "40",
+      "match_date": "2026-12-29",
+      "fcb_source": "/frontend/individuals/partides-eliminatories/225/474/1215",
+      "player1": "GASSÓ CHUMILLAS, JORDI",
+      "player2": "CHUECOS ENRIQUEZ, LUIS",
+      "video_url": "https://www.youtube.com/watch?v=cKlutj0BkO8",
+      "video_title": "II TORNEIG 600 (SETZENS DE FINAL) - JORDI GASSÓ vs LUIS CHUECOS",
+      "verified": true
     }
   ]
 }
